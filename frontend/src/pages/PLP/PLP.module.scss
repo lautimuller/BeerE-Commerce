@@ -1,0 +1,12 @@
+@use '@styles/variables' as *;
+
+.page {
+  min-height:     100vh;
+  display:        flex;
+  flex-direction: column;
+  background:     $color-base;
+
+  main {
+    flex: 1;
+  }
+}

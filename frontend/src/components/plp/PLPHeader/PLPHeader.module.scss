@@ -1,0 +1,73 @@
+@use '@styles/variables' as *;
+
+.header {
+  padding:          $spacing-md;
+  background-color: $color-white;
+
+  @include md {
+    padding: $spacing-lg $spacing-xl;
+  }
+}
+
+.topBar {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+  margin-bottom:   $spacing-lg;
+}
+
+.menuButton {
+  display:        flex;
+  flex-direction: column;
+  gap:            5px;
+  padding:        $spacing-xs;
+  background:     none;
+  border:         none;
+  cursor:         pointer;
+}
+
+.menuLine {
+  display:       block;
+  width:         22px;
+  height:        2px;
+  background:    $color-text-dark;
+  border-radius: 2px;
+  transition:    $transition-base;
+}
+
+.avatar {
+  width:         40px;
+  height:        40px;
+  border-radius: $radius-full;
+  overflow:      hidden;
+  flex-shrink:   0;
+}
+
+.avatarImage {
+  width:      100%;
+  height:     100%;
+  object-fit: cover;
+}
+
+.greeting {
+  margin-bottom: $spacing-md;
+}
+
+.greetingSubtitle {
+  font-size:   $font-size-base;
+  color:       $color-text-medium;
+  font-weight: 400;
+  margin-bottom: $spacing-xs;
+}
+
+.greetingTitle {
+  font-size:   $font-size-xl;
+  font-weight: 700;
+  color:       $color-text-dark;
+}
+
+.sectionTitle {
+  font-size:   $font-size-md;
+  font-weight: 700;
+  color:       $color-text-dark;
+}

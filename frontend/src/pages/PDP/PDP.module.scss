@@ -1,0 +1,20 @@
+@use '@styles/variables' as *;
+
+.page {
+  min-height:     100vh;
+  display:        flex;
+  flex-direction: column;
+  background:     $color-white;
+  padding-bottom: 90px;
+}
+
+.content {
+  flex:           1;
+  background:     $color-white;
+  border-top:     1.5px solid $color-border;
+  padding-top:    $spacing-sm;
+
+  @include md {
+    padding: $spacing-sm $spacing-xl 0;
+  }
+}

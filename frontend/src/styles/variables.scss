@@ -1,0 +1,53 @@
+// Colors
+$color-primary:      #F5A623;
+$color-primary-dark: #E09415;
+$color-background:   #F2F2F2;
+$color-white:        #FFFFFF;
+$color-base:         #FAFAFA;
+$color-text-dark:    #1A1A1A;
+$color-text-medium:  #555555;
+$color-text-light:   #888888;
+$color-star:         #F5A623;
+$color-border:       #E0E0E0;
+$color-error:        #D32F2F;
+
+// Typography
+$font-family-base: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+$font-size-xs:     12px;
+$font-size-sm:     13px;
+$font-size-base:   14px;
+$font-size-md:     16px;
+$font-size-lg:     18px;
+$font-size-xl:     22px;
+
+// Spacing
+$spacing-xs:  4px;
+$spacing-sm:  8px;
+$spacing-md:  16px;
+$spacing-lg:  24px;
+$spacing-xl:  32px;
+
+// Border radius
+$radius-sm:   8px;
+$radius-md:   12px;
+$radius-lg:   20px;
+$radius-full: 50%;
+
+// Shadows
+$shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
+$shadow-bar:  0 -2px 12px rgba(0, 0, 0, 0.08);
+
+// Breakpoints — mobile first
+$bp-sm:  480px;   // large mobile
+$bp-md:  768px;   // tablet
+$bp-lg:  1024px;  // desktop
+$bp-xl:  1280px;  // wide desktop
+
+// Mixins — always mobile first (min-width)
+@mixin sm  { @media (min-width: $bp-sm)  { @content; } }
+@mixin md  { @media (min-width: $bp-md)  { @content; } }
+@mixin lg  { @media (min-width: $bp-lg)  { @content; } }
+@mixin xl  { @media (min-width: $bp-xl)  { @content; } }
+
+// Transitions
+$transition-base: all 0.2s ease;

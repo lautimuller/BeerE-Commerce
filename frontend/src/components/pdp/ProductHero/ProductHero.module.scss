@@ -1,0 +1,28 @@
+@use '@styles/variables' as *;
+
+.hero {
+  background:      $color-white;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  padding:         $spacing-xl $spacing-lg;
+  padding-bottom:  60px;
+  min-height:      280px;
+  position:        relative;
+
+  @include md {
+    min-height:     340px;
+    padding-bottom: 70px;
+  }
+}
+
+.image {
+  height:     240px;
+  width:      auto;
+  max-width:  80%;
+  object-fit: contain;
+
+  @include md {
+    height: 300px;
+  }
+}

@@ -1,0 +1,22 @@
+@use '@styles/variables' as *;
+
+.container {
+  display:         flex;
+  flex-direction:  column;
+  align-items:     center;
+  justify-content: center;
+  padding:         $spacing-xl;
+  gap:             $spacing-sm;
+}
+
+.title {
+  font-size:   $font-size-lg;
+  font-weight: 600;
+  color:       $color-error;
+}
+
+.message {
+  font-size: $font-size-sm;
+  color:     $color-text-medium;
+  text-align: center;
+}

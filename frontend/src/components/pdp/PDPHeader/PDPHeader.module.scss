@@ -1,0 +1,38 @@
+@use '@styles/variables' as *;
+
+.header {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+  padding:         $spacing-md;
+  background:      $color-white;
+  position:        relative;
+  z-index:         10;
+
+  @include md {
+    padding: $spacing-md $spacing-xl;
+  }
+}
+
+.title {
+  font-size:   $font-size-md;
+  font-weight: 600;
+  color:       $color-text-dark;
+}
+
+.iconButton {
+  width:           36px;
+  height:          36px;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  font-size:       $font-size-lg;
+  color:           $color-text-dark;
+  border-radius:   $radius-full;
+  background:      $color-background;
+  transition:      $transition-base;
+
+  &:hover {
+    background: $color-border;
+  }
+}

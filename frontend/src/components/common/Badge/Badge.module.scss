@@ -1,0 +1,18 @@
+@use '@styles/variables' as *;
+
+.badge {
+  display:     flex;
+  align-items: center;
+  gap:         $spacing-xs;
+}
+
+.icon {
+  font-size:   $font-size-sm;
+  line-height: 1;
+}
+
+.value {
+  font-size:   $font-size-sm;
+  font-weight: 500;
+  color:       $color-text-medium;
+}

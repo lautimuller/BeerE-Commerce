@@ -1,0 +1,35 @@
+@use '@styles/variables' as *;
+
+.wrapper {
+  padding: $spacing-md;
+
+  @include md {
+    padding: $spacing-lg $spacing-xl;
+  }
+}
+
+.title {
+  font-size:     $font-size-md;
+  font-weight:   700;
+  color:         $color-text-dark;
+  margin-bottom: $spacing-sm;
+}
+
+.text {
+  font-size:   $font-size-base;
+  color:       $color-text-medium;
+  line-height: 1.6;
+}
+
+.readMore {
+  color:           $color-primary;
+  font-size:       $font-size-base;
+  font-weight:     500;
+  display:         inline;
+  text-decoration: none;
+  transition:      $transition-base;
+
+  &:hover {
+    color: $color-primary-dark;
+  }
+}

@@ -1,0 +1,54 @@
+@use '@styles/variables' as *;
+
+.bar {
+  position:        sticky;
+  bottom:          0;
+  display:         flex;
+  align-items:     center;
+  gap:             $spacing-md;
+  padding:         $spacing-md;
+  background:      $color-white;
+  box-shadow:      $shadow-bar;
+  z-index:         10;
+
+  @include md {
+    padding: $spacing-md $spacing-xl;
+  }
+}
+
+.cartIcon {
+  width:           52px;
+  height:          52px;
+  border-radius:   $radius-md;
+  border:          1.5px solid $color-border;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  color:           $color-primary;
+  flex-shrink:     0;
+  transition:      $transition-base;
+
+  &:hover {
+    border-color: $color-primary;
+    background:   rgba($color-primary, 0.05);
+  }
+}
+
+.addToCart {
+  flex:            1;
+  height:          52px;
+  border-radius:   $radius-lg;
+  background:      $color-primary;
+  color:           $color-white;
+  font-size:       $font-size-md;
+  font-weight:     600;
+  transition:      $transition-base;
+
+  &:hover {
+    background: $color-primary-dark;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
