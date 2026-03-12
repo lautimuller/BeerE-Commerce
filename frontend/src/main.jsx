@@ -1,14 +1,15 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import CartProvider from '@context/CartProvider.jsx';
 import App from './App.jsx';
 import '@styles/global.scss';
 
 const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
-      retry: 1,                    // only retry failed requests once
-      refetchOnWindowFocus: false, // prevent unexpected refetches on tab switch
+      retry: 1,
+      refetchOnWindowFocus: false,
     },
   },
 });
@@ -16,7 +17,9 @@ const queryClient = new QueryClient({
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <QueryClientProvider client={queryClient}>
-      <App />
+      <CartProvider>
+        <App />
+      </CartProvider>
     </QueryClientProvider>
   </StrictMode>
 );

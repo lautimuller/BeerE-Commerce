@@ -1,0 +1,187 @@
+@use '@styles/variables' as *;
+
+.overlay {
+  position:       fixed;
+  inset:          0;
+  background:     rgba(0, 0, 0, 0);
+  z-index:        100;
+  pointer-events: none;
+  transition:     background 0.3s ease;
+
+  &.overlayVisible {
+    background:     rgba(0, 0, 0, 0.4);
+    pointer-events: all;
+  }
+}
+
+.drawer {
+  position:       fixed;
+  top:            0;
+  left:           0;
+  height:         100vh;
+  width:          80%;
+  max-width:      300px;
+  background:     $color-white;
+  z-index:        101;
+  display:        flex;
+  flex-direction: column;
+  transform:      translateX(-100%);
+  transition:     transform 0.3s ease;
+
+  &.drawerOpen {
+    transform: translateX(0);
+  }
+}
+
+.branding {
+  display:         flex;
+  align-items:     center;
+  gap:             $spacing-sm;
+  padding:         $spacing-lg $spacing-md $spacing-md;
+}
+
+.brandIcon {
+  font-size: 24px;
+}
+
+.brandName {
+  font-size:   $font-size-lg;
+  font-weight: 700;
+  color:       $color-text-dark;
+  flex:        1;
+}
+
+.closeButton {
+  width:           32px;
+  height:          32px;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  border-radius:   $radius-full;
+  color:           $color-text-medium;
+  transition:      $transition-base;
+
+  &:hover {
+    background: $color-background;
+  }
+}
+
+.user {
+  display:     flex;
+  align-items: center;
+  gap:         $spacing-md;
+  padding:     $spacing-md;
+  background:  $color-background;
+  margin:      0 $spacing-md $spacing-md;
+  border-radius: $radius-md;
+}
+
+.userAvatar {
+  width:         44px;
+  height:        44px;
+  border-radius: $radius-full;
+  overflow:      hidden;
+  flex-shrink:   0;
+}
+
+.userAvatarImg {
+  width:      100%;
+  height:     100%;
+  object-fit: cover;
+}
+
+.userGreeting {
+  font-size: $font-size-xs;
+  color:     $color-text-light;
+}
+
+.userName {
+  font-size:   $font-size-base;
+  font-weight: 600;
+  color:       $color-text-dark;
+}
+
+.divider {
+  height:     1px;
+  background: $color-border;
+  margin:     $spacing-sm $spacing-md;
+}
+
+.nav {
+  display:        flex;
+  flex-direction: column;
+  padding:        $spacing-xs $spacing-sm;
+}
+
+.navItem {
+  display:       flex;
+  align-items:   center;
+  gap:           $spacing-md;
+  padding:       $spacing-sm $spacing-md;
+  border-radius: $radius-md;
+  width:         100%;
+  text-align:    left;
+  position:      relative;
+  transition:    $transition-base;
+  color:         $color-text-medium;
+
+  &:hover {
+    background: $color-background;
+    color:      $color-text-dark;
+  }
+
+  &.navItemActive {
+    background: rgba($color-primary, 0.08);
+    color:      $color-primary;
+
+    .navLabel {
+      font-weight: 600;
+      color:       $color-primary;
+    }
+  }
+}
+
+.navIcon {
+  font-size:   18px;
+  flex-shrink: 0;
+  width:       24px;
+  text-align:  center;
+}
+
+.navLabel {
+  font-size:  $font-size-base;
+  font-weight: 500;
+  flex:        1;
+}
+
+.cartBadge {
+  background:    $color-primary;
+  color:         $color-white;
+  font-size:     10px;
+  font-weight:   700;
+  width:         20px;
+  height:        20px;
+  border-radius: $radius-full;
+  display:       flex;
+  align-items:   center;
+  justify-content: center;
+}
+
+.activeIndicator {
+  width:         4px;
+  height:        4px;
+  border-radius: $radius-full;
+  background:    $color-primary;
+}
+
+.drawerFooter {
+  margin-top: auto;
+  padding:    $spacing-md;
+  border-top: 1px solid $color-border;
+}
+
+.version {
+  font-size:  $font-size-xs;
+  color:      $color-text-light;
+  text-align: center;
+}

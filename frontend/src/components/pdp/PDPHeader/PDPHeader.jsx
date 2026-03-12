@@ -5,7 +5,7 @@ import styles from './PDPHeader.module.scss';
 const PDPHeader = memo(() => {
   const navigate = useNavigate();
 
-  const handleBack = () => navigate('/products');
+  const handleBack = () => navigate('/');
 
   const handleMore = () => window.alert('More options');
 
