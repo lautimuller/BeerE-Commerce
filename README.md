@@ -4,6 +4,11 @@ A full-stack beer e-commerce web application built with React and Node.js, featu
 
 ---
 
+![ScreenRecording2026-03-12at12 29 39-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/2e7155f0-f408-4b9a-9e4e-891cea8d0436)
+
+
+---
+
 ## Repository Structure
 
 ```
