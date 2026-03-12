@@ -1,6 +1,10 @@
 import { useContext } from 'react';
 import { CartContext } from '@context/cartContext.js';
 
+/**
+ * Custom hook to access the cart context
+ * @returns {Object} The cart context
+ */
 const useCart = () => {
   const context = useContext(CartContext);
 

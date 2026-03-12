@@ -1,8 +1,18 @@
 import { useQuery } from '@tanstack/react-query';
 import { fetchStockPrice } from '@api/stockPrice.api.js';
 
+/**
+ * Query key for the stock price
+ * @param {string} sku - The SKU
+ * @returns {Array} The query key
+ */
 export const STOCK_PRICE_QUERY_KEY = (sku) => ['stock-price', sku];
 
+/**
+ * Custom hook to fetch the stock price for a given SKU
+ * @param {string} sku - The SKU
+ * @returns {Object} The stock price
+ */
 const useStockPrice = (sku) => {
   return useQuery({
     queryKey: STOCK_PRICE_QUERY_KEY(sku),
