@@ -2,6 +2,7 @@ import { memo } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import useCart from '@hooks/useCart.js';
 import styles from './NavDrawer.module.scss';
+import config from '@config/env.js';
 
 const NAV_LINKS = [
   { label: 'Products',  path: '/',  icon: '🏠' },
@@ -60,7 +61,7 @@ const NavDrawer = memo(({ isOpen, onClose, onOpenCart }) => {
         <div className={styles.user}>
           <div className={styles.userAvatar}>
             <img
-              src="https://i.pravatar.cc/40"
+              src={config.userAvatar}
               alt="User avatar"
               className={styles.userAvatarImg}
             />

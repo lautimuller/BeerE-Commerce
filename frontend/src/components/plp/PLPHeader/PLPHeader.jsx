@@ -1,5 +1,6 @@
 import { memo, useState } from 'react';
 import { NavDrawer, CartDrawer } from '@components/common/index.js';
+import config from '@config/env.js';
 import styles from './PLPHeader.module.scss';
 
 const PLPHeader = memo(() => {
@@ -27,7 +28,7 @@ const PLPHeader = memo(() => {
             aria-label="Open menu"
           >
             <img
-              src="https://i.pravatar.cc/40"
+              src={config.userAvatar}
               alt="User avatar"
               className={styles.avatarImage}
             />
